@@ -1,0 +1,59 @@
+@import url("https://fonts.googleapis.com/css2?family=Phudu:wght@300..900&family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap");
+
+@import "tailwindcss";
+
+:root {
+  /* Brand Colors */
+  --color-primary: #000000;
+  --color-secondary: #3d3d3d;
+  --color-background: #f7f7f5;
+  --color-surface: #ffffff;
+
+  /* Text Colors */
+  --color-text-primary: #080808;
+  --color-text-secondary: #777777;
+  --color-text-light: #ffffff;
+
+  /* Border Colors */
+  --color-border: #e5e5e5;
+
+  /* Typography */
+  --font-display: "Phudu", sans-serif;
+  --font-body: "Urbanist", sans-serif;
+
+  /* Animation */
+  --ease-smooth: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  background: var(--color-background);
+  color: var(--color-text-primary);
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+::selection {
+  background: var(--color-primary);
+  color: var(--color-text-light);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-body {
+  font-family: var(--font-primary);
+}
